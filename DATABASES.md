@@ -1,5 +1,6 @@
 Contaminant removal Databases
 
 1. Fasta file with any amplification primers. (ex. [primerB](https://github.com/shandley/hecatomb/blob/master/databases/contaminants/primerB.fa))
-2. Text file (*.tsv) with library adapter sequences (ex. NebNext adapters)
-3. Text file (*.txv) with reverse complement of primerB and adapter truncation (ex. PrimerB + six)
+2. Fasta file with library adapter sequences (ex. [NebNext Adapters](https://github.com/shandley/hecatomb/blob/master/databases/contaminants/nebnext_adapters.fa))
+3. Fasta file with reverse complement of primerB and adapter truncation (ex. [PrimerB + 6](https://github.com/shandley/hecatomb/blob/master/databases/contaminants/rc_primerB_ad6.fa))
+4. Fasta file of vector contaminants (ex. [Vector Contaminants](https://github.com/shandley/hecatomb/blob/master/databases/contaminants/vector_contaminats.fa.gz). Note this is a zipped Fasta file)
