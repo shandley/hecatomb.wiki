@@ -1,4 +1,4 @@
-Contaminant removal Databases
+## Contaminant removal databases
 
 1. Fasta file with any amplification primers. (ex. [primerB](https://github.com/shandley/hecatomb/blob/master/databases/contaminants/primerB.fa))
 2. Fasta file with library adapter sequences (ex. [NebNext Adapters](https://github.com/shandley/hecatomb/blob/master/databases/contaminants/nebnext_adapters.fa))
