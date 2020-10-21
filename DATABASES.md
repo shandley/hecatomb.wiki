@@ -12,4 +12,4 @@ Examples of common non-biological contaminant found in virome data:
 Host reference genomes masked of viral and other (see: http://seqanswers.com/forums/showthread.php?t=42552) sequences.
 
 1. [Human Masked Reference Genome](https://zenodo.org/record/4116107#.X5B7ti9h3UI)
-2. Mouse Masked Reference Genome
+2. [Mouse Masked Reference Genome](https://zenodo.org/record/4116249#.X5CG7y9h3UI)
