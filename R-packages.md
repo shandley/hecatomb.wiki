@@ -3,9 +3,12 @@ These are the _R_ packages that you will need to install to use `hecatomb`. Some
 First, install the standard _R_ packages, including BioConductor:
 
 ```
-install.packages(c("BiocManager", "data.table", "forestmangr", "ggpubr", "janitor",  "plotly", "randomForest", "rstatix",  "tidylog", "tidyverse", "vegan"), dependencies = TRUE)
+install.packages(c("BiocManager", "data.table", "rstatix",  "tidylog", "tidyverse"), dependencies = TRUE)
 ```
 
+Descriptions:
+
+	* [BiocManager](https://cran.r-project.org/web/packages/BiocManager/index.html): Allows access to Bioconductor Project packages
 Next, install the packages that are part of BioConductor
 
 ```
@@ -30,3 +33,6 @@ library("tidyverse"); packageVersion("tidyverse")
 library("tximport"); packageVersion("tximport")
 library("vegan"); packageVersion("vegan") # adonis
 ```
+
+Optional Packages you may find useful for your analysis:
+
