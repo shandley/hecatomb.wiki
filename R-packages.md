@@ -6,7 +6,7 @@ First, install the standard _R_ packages, including BioConductor:
 install.packages(c("BiocManager", "data.table", "rstatix",  "tidylog", "tidyverse"), dependencies = TRUE)
 ```
 
-*Descriptions:*
+**Descriptions:**
 
 * [tidyverse](https://www.tidyverse.org): A standard to work with data in a _tidy_ way in R. Includes ggplot, dplyr and more.
 * [tidylog](https://github.com/elbersb/tidylog): Provides additional details about your tidy operations in the RStudio console (optional but highly recommended).
