@@ -1,38 +1,28 @@
-These are the _R_ packages that you will need to install to use _hecatomb_. Some are installable directly, and others will require [BioConductor](https://bioconductor.org/) that we will also install.
+These are the _R_ libraries that you will need to install to analyze data output from the _hecatomb_ workflow. Some are installable directly, and other optional libraries will require [BioConductor](https://bioconductor.org/) that we will also install.
 
-First, install the standard _R_ packages, including BioConductor:
+## Required libraries:
+
+First, install the standard _R_ libraries:
+
+The commands below should be entered directly into an R console, preferably accessed using [Rstudio](https://rstudio.com), or optionally using R from the command line:
 
 ```
-install.packages(c("BiocManager", "data.table", "rstatix",  "tidylog", "tidyverse"), dependencies = TRUE)
+install.packages(c("BiocManager", "tidyverse",  "tidylog", "rstatix"), dependencies = TRUE)
 ```
 
-**Descriptions:**
-
+### Descriptions:
+* [BiocManager](https://cran.r-project.org/web/packages/BiocManager/index.html): Allows access to Bioconductor Project packages.
 * [tidyverse](https://www.tidyverse.org): A standard to work with data in a _tidy_ way in R. Includes ggplot, dplyr and more.
 * [tidylog](https://github.com/elbersb/tidylog): Provides additional details about your tidy operations in the RStudio console (optional but highly recommended).
 * [rstatix](https://github.com/kassambara/rstatix): tidy statistics in R (also technically optional, but used extensively for statistical analysis of hecatomb data in our lab).
 
+## Optional libraries:
+These are libraries that we have found to be useful for analyzing data output by the _hecatomb_ workflow:
 
-You should be able to import all of these:
+* [data.table](https://github.com/Rdatatable/data.table): A high-perfromance version of base R's data.frame. Really useful for fast, memory efficient operations, particularly for large data tables. If you are struggling with slow i/o performance or other table operations such as joins then consider using data.table
+* [phyloseq](https://joey711.github.io/phyloseq/): Hecatomb's data format is largely based on Phyloseq. As such, many of the built in functions of phyloseq may be applicable to your analysis.
+*[plotly](https://plotly.com/r/): An interface to the brilliant interactive plotly library from the plots you create from ggplot. Useful if you want to use your mouse to select specific parts of a plot for visualization.
 
-```
-library("data.table"); packageVersion("data.table")
-library("forestmangr"); packageVersion("forestmangr") # for rounding all numeric columns
-library("ggpubr"); packageVersion("ggpubr")
-library("janitor"); packageVersion("janitor")
-library("microbiome"); packageVersion("microbiome")
-library("phyloseq"); packageVersion("phyloseq")
-library("plotly"); packageVersion("plotly")
-library("randomForest"); packageVersion("randomForest")
-library("rstatix"); packageVersion("rstatix")
-library("speedyseq"); packageVersion("speedyseq")
-library("tidylog"); packageVersion("tidylog")
-library("tidyverse"); packageVersion("tidyverse")
-library("tximport"); packageVersion("tximport")
-library("vegan"); packageVersion("vegan") # adonis
-```
 
-Optional Packages you may find useful for your analysis:
 
-* [BiocManager](https://cran.r-project.org/web/packages/BiocManager/index.html): Allows access to Bioconductor Project packages.
 
