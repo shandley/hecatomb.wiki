@@ -1,4 +1,4 @@
-These are the _R_ packages that you will need to install to use `hecatomb`. Some are installable directly, and others will require [BioConductor](https://bioconductor.org/) that we will also install.
+These are the _R_ packages that you will need to install to use _hecatomb_. Some are installable directly, and others will require [BioConductor](https://bioconductor.org/) that we will also install.
 
 First, install the standard _R_ packages, including BioConductor:
 
@@ -6,14 +6,12 @@ First, install the standard _R_ packages, including BioConductor:
 install.packages(c("BiocManager", "data.table", "rstatix",  "tidylog", "tidyverse"), dependencies = TRUE)
 ```
 
-Descriptions:
+*Descriptions:*
 
-	* [BiocManager](https://cran.r-project.org/web/packages/BiocManager/index.html): Allows access to Bioconductor Project packages
-Next, install the packages that are part of BioConductor
+* [tidyverse](https://www.tidyverse.org): A standard to work with data in a _tidy_ way in R. Includes ggplot, dplyr and more.
+* [tidylog](https://github.com/elbersb/tidylog): Provides additional details about your tidy operations in the RStudio console (optional but highly recommended).
+* [rstatix](https://github.com/kassambara/rstatix): tidy statistics in R (also technically optional, but used extensively for statistical analysis of hecatomb data in our lab).
 
-```
-BiocManager::install(c("microbiome", "phyloseq", "speedyseq", "tximport"))
-```
 
 You should be able to import all of these:
 
@@ -35,4 +33,6 @@ library("vegan"); packageVersion("vegan") # adonis
 ```
 
 Optional Packages you may find useful for your analysis:
+
+* [BiocManager](https://cran.r-project.org/web/packages/BiocManager/index.html): Allows access to Bioconductor Project packages.
 
