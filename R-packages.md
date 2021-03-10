@@ -1,9 +1,9 @@
 These are the _R_ libraries that you will need to install to analyze data output from the _hecatomb_ workflow. Some are installable directly, and other optional libraries will require [BioConductor](https://bioconductor.org/) that we will also install.
 
-## Required libraries:
+## Recommended libraries:
 These are libraries we have found essential for working with hecatomb data.
 
-The command below should be entered directly into an R console, preferably accessed using [Rstudio](https://rstudio.com), or optionally using R from the command line:
+To install the recommended libraries, the command below can be entered directly into an R console, preferably accessed using [Rstudio](https://rstudio.com), or optionally using R from the command line:
 
 ```
 install.packages(c("BiocManager", "tidyverse",  "tidylog", "rstatix"), dependencies = TRUE)
